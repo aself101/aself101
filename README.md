@@ -11,11 +11,11 @@
 
 <!-- SHIPPED:START -->
 ```text
+@uluops/ops-sdk       7.5.0   2026-12-09
+@uluops/registry-sdk  0.65.0  2026-12-08
 @uluops/setup         0.23.0  2026-12-01
 @uluops/ops-mcp       0.37.0  2026-12-01
 @uluops/registry-mcp  0.19.0  2026-12-01
-@uluops/cli           0.48.1  2026-12-01
-@uluops/core          0.60.2  2026-12-01
 ```
 <!-- SHIPPED:END -->
 
@@ -35,9 +35,9 @@
 | :-- | :-- | :-- | :-- | :-- |
 | 03 | [**@uluops/core** ↗](https://www.npmjs.com/package/@uluops/core) | `0.60.2` | 2026-12-01 | Execution engine: agents, commands, workflows and pipelines |
 | 04 | [**@uluops/cli** ↗](https://www.npmjs.com/package/@uluops/cli) | `0.48.1` | 2026-12-01 | `ulu`: runs, findings, issues and the registry from one command |
-| 05 | [**@uluops/ops-sdk** ↗](https://www.npmjs.com/package/@uluops/ops-sdk) | `7.4.2` | 2026-11-30 | Typed TypeScript client for the tracker API |
+| 05 | [**@uluops/ops-sdk** ↗](https://www.npmjs.com/package/@uluops/ops-sdk) | `7.5.0` | 2026-12-09 | Typed TypeScript client for the tracker API |
 | 06 | [**@uluops/ops-mcp** ↗](https://www.npmjs.com/package/@uluops/ops-mcp) | `0.37.0` | 2026-12-01 | MCP server for the tracker: runs, findings, issues, analytics |
-| 07 | [**@uluops/registry-sdk** ↗](https://www.npmjs.com/package/@uluops/registry-sdk) | `0.64.5` | 2026-11-30 | SDK for the Registry API |
+| 07 | [**@uluops/registry-sdk** ↗](https://www.npmjs.com/package/@uluops/registry-sdk) | `0.65.0` | 2026-12-08 | SDK for the Registry API |
 | 08 | [**@uluops/registry-mcp** ↗](https://www.npmjs.com/package/@uluops/registry-mcp) | `0.19.0` | 2026-12-01 | MCP server for the Registry: definitions, versions, analytics |
 | 09 | [**@uluops/sdk-core** ↗](https://www.npmjs.com/package/@uluops/sdk-core) | `0.23.0` | 2026-11-30 | Shared infrastructure for the UluOps SDKs |
 | 10 | [**@uluops/setup** ↗](https://www.npmjs.com/package/@uluops/setup) | `0.23.0` | 2026-12-01 | Installer for UluOps agentic harnesses |
