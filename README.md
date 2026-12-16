@@ -11,11 +11,11 @@
 
 <!-- SHIPPED:START -->
 ```text
-@uluops/ops-sdk       8.3.0   2026-12-15
-@uluops/registry-sdk  0.68.0  2026-12-14
-@uluops/sdk-core      0.25.0  2026-12-14
-@uluops/registry-mcp  0.21.0  2026-12-14
-@uluops/cli           0.49.0  2026-12-13
+mcp-secure-server     0.1.2-security  2026-12-15
+@uluops/ops-sdk       8.3.0           2026-12-15
+@uluops/registry-sdk  0.68.0          2026-12-14
+@uluops/sdk-core      0.25.0          2026-12-14
+@uluops/registry-mcp  0.21.0          2026-12-14
 ```
 <!-- SHIPPED:END -->
 
@@ -43,13 +43,13 @@
 | 10 | [**@uluops/setup** ↗](https://www.npmjs.com/package/@uluops/setup) | `0.23.0` | 2026-12-01 | Installer for UluOps agentic harnesses |
 | 11 | [**@uluops/taxonomy** ↗](https://www.npmjs.com/package/@uluops/taxonomy) | `1.1.0` | 2026-08-22 | The UluOps failure taxonomy: 4 domains, 28 modes, 5 severities |
 | 12 | [**@uluops/agent-metrics** ↗](https://www.npmjs.com/package/@uluops/agent-metrics) | `0.14.0` | 2026-11-28 | Metrics from Claude Code and Codex session files |
-| 13 | [**mcp-secure-server** ↗](https://www.npmjs.com/package/mcp-secure-server) | `0.1.1-security` | 2026-10-25 | Secure-by-default MCP server with 5-layer validation |
+| 13 | [**mcp-secure-server** ↗](https://www.npmjs.com/package/mcp-secure-server) | `0.1.2-security` | 2026-12-15 | Secure-by-default MCP server with 5-layer validation |
 
 ### Projects
 
 | # | Project | Latest | Shipped | What it is |
 | :-- | :-- | :-- | :-- | :-- |
-| 14 | [**darkroom** ↗](https://github.com/aself101/darkroom) | `main` | 2026-09-24 | Local studio for image and video generation |
+| 14 | [**darkroom** ↗](https://github.com/aself101/darkroom) | `main` | 2026-12-15 | Local studio for image and video generation |
 <!-- PACKAGES:END -->
 
 ## Now
