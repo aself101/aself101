@@ -11,11 +11,11 @@
 
 <!-- SHIPPED:START -->
 ```text
+@uluops/setup         0.24.0          2026-12-24
 mcp-secure-server     0.1.2-security  2026-12-15
 @uluops/ops-sdk       8.3.0           2026-12-15
 @uluops/registry-sdk  0.68.0          2026-12-14
 @uluops/sdk-core      0.25.0          2026-12-14
-@uluops/registry-mcp  0.21.0          2026-12-14
 ```
 <!-- SHIPPED:END -->
 
@@ -40,7 +40,7 @@ mcp-secure-server     0.1.2-security  2026-12-15
 | 07 | [**@uluops/registry-sdk** ↗](https://www.npmjs.com/package/@uluops/registry-sdk) | `0.68.0` | 2026-12-14 | SDK for the Registry API |
 | 08 | [**@uluops/registry-mcp** ↗](https://www.npmjs.com/package/@uluops/registry-mcp) | `0.21.0` | 2026-12-14 | MCP server for the Registry: definitions, versions, analytics |
 | 09 | [**@uluops/sdk-core** ↗](https://www.npmjs.com/package/@uluops/sdk-core) | `0.25.0` | 2026-12-14 | Shared infrastructure for the UluOps SDKs |
-| 10 | [**@uluops/setup** ↗](https://www.npmjs.com/package/@uluops/setup) | `0.23.0` | 2026-12-01 | Installer for UluOps agentic harnesses |
+| 10 | [**@uluops/setup** ↗](https://www.npmjs.com/package/@uluops/setup) | `0.24.0` | 2026-12-24 | Installer for UluOps agentic harnesses |
 | 11 | [**@uluops/taxonomy** ↗](https://www.npmjs.com/package/@uluops/taxonomy) | `1.1.0` | 2026-08-22 | The UluOps failure taxonomy: 4 domains, 28 modes, 5 severities |
 | 12 | [**@uluops/agent-metrics** ↗](https://www.npmjs.com/package/@uluops/agent-metrics) | `0.14.0` | 2026-11-28 | Metrics from Claude Code and Codex session files |
 | 13 | [**mcp-secure-server** ↗](https://www.npmjs.com/package/mcp-secure-server) | `0.1.2-security` | 2026-12-15 | Secure-by-default MCP server with 5-layer validation |
