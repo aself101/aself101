@@ -11,8 +11,8 @@
 
 <!-- SHIPPED:START -->
 ```text
+@uluops/agent-metrics  0.15.1          2026-12-26
 @uluops/setup          0.25.0          2026-12-26
-@uluops/agent-metrics  0.15.0          2026-12-26
 @uluops/registry-sdk   0.69.0          2026-12-25
 mcp-secure-server      0.1.2-security  2026-12-15
 @uluops/ops-sdk        8.3.0           2026-12-15
@@ -42,7 +42,7 @@ mcp-secure-server      0.1.2-security  2026-12-15
 | 09 | [**@uluops/sdk-core** ↗](https://www.npmjs.com/package/@uluops/sdk-core) | `0.25.0` | 2026-12-14 | Shared infrastructure for the UluOps SDKs |
 | 10 | [**@uluops/setup** ↗](https://www.npmjs.com/package/@uluops/setup) | `0.25.0` | 2026-12-26 | Installer for UluOps agentic harnesses |
 | 11 | [**@uluops/taxonomy** ↗](https://www.npmjs.com/package/@uluops/taxonomy) | `1.1.0` | 2026-08-22 | The UluOps failure taxonomy: 4 domains, 28 modes, 5 severities |
-| 12 | [**@uluops/agent-metrics** ↗](https://www.npmjs.com/package/@uluops/agent-metrics) | `0.15.0` | 2026-12-26 | Metrics from Claude Code and Codex session files |
+| 12 | [**@uluops/agent-metrics** ↗](https://www.npmjs.com/package/@uluops/agent-metrics) | `0.15.1` | 2026-12-26 | Metrics from Claude Code and Codex session files |
 | 13 | [**mcp-secure-server** ↗](https://www.npmjs.com/package/mcp-secure-server) | `0.1.2-security` | 2026-12-15 | Secure-by-default MCP server with 5-layer validation |
 
 ### Projects
